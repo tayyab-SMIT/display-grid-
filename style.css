@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.grid{
+    display: grid;
+    width: 600px;
+    border: 2px solid black;
+    margin: 30px auto;
+    padding: 10px;
+    gap: 10px;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-areas: 
+    "header header header"
+    "sidebar content1 content1"
+    "sidebar content2 content3"
+    "footer  footer  footer" ;
+
+}
+.header{
+    grid-area: header;
+    background-color: lime;
+    padding: 20px;
+    text-align: center;
+
+
+}
+.sidebar{
+    grid-area: sidebar;
+    background-color: lime;
+    padding: 20px ;
+    text-align: center;
+}
+.content1{
+    grid-area: content1;
+    background-color: lime;
+    padding: 20px;
+    text-align: center;
+}
+.content2{
+    grid-area: content2;
+    background-color: lime;
+    padding: 20px;
+    text-align: center;
+}
+.content3{
+    grid-area: content3;
+    background-color: lime;
+    padding: 20px;
+    text-align: center;
+}
+.footer{
+    grid-area: footer;
+    background-color: lime;
+    padding: 20px;
+    text-align: center;
+}
+@media (max-width:600px) {
+    .grid{
+        width: 95%;
+    }
+    
+}
+
+
+
+
+
